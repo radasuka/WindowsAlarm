@@ -11,6 +11,7 @@
   
   <ItemGroup>
     <PackageReference Include="MahApps.Metro" Version="2.4.10" />
+    <PackageReference Include="MahApps.Metro.IconPacks.Material" Version="5.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.8" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="9.0.8" />
     <PackageReference Include="Microsoft.Extensions.Configuration" Version="9.0.8" />
@@ -24,6 +25,7 @@
   
   <ItemGroup>
     <ProjectReference Include="..\WindowsAlarmApp.Core\WindowsAlarmApp.Core.csproj" />
+    <ProjectReference Include="..\WindowsAlarm.Infrastructure\WindowsAlarm.Infrastructure.csproj" />
   </ItemGroup>
 
   <ItemGroup>

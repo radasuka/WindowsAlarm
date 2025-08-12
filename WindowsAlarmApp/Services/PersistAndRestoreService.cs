@@ -38,7 +38,10 @@ public class PersistAndRestoreService : IPersistAndRestoreService
         {
             foreach (DictionaryEntry property in properties)
             {
-                App.Current.Properties.Add(property.Key, property.Value);
+                if (!App.Current.Properties.Contains(property.Key))
+                {
+                    App.Current.Properties.Add(property.Key, property.Value);
+                }
             }
         }
     }
