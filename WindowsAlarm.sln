@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsAlarmApp", "WindowsAlarmApp\WindowsAlarmApp.csproj", "{BB03CCDC-F915-5D29-490F-BF122D5B5162}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsAlarmApp.Core", "WindowsAlarmApp.Core\WindowsAlarmApp.Core.csproj", "{7C1473A0-D5C8-7768-62DB-6AC270B3041C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsAlarmTray", "WindowsAlarmTray\WindowsAlarmTray.csproj", "{C476D619-7707-44DD-94BB-6FE564B12356}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsAlarmExecutor", "WindowsAlarmExecutor\WindowsAlarmExecutor.csproj", "{9D54F59F-6A25-4E0D-ADF2-F75276821549}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsAlarm.Infrastructure", "WindowsAlarm.Infrastructure\WindowsAlarm.Infrastructure.csproj", "{C0F44141-2A1B-4A6C-8CA8-E9AA4F6F64BE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB03CCDC-F915-5D29-490F-BF122D5B5162}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB03CCDC-F915-5D29-490F-BF122D5B5162}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB03CCDC-F915-5D29-490F-BF122D5B5162}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB03CCDC-F915-5D29-490F-BF122D5B5162}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C1473A0-D5C8-7768-62DB-6AC270B3041C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C1473A0-D5C8-7768-62DB-6AC270B3041C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C1473A0-D5C8-7768-62DB-6AC270B3041C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C1473A0-D5C8-7768-62DB-6AC270B3041C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C476D619-7707-44DD-94BB-6FE564B12356}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C476D619-7707-44DD-94BB-6FE564B12356}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C476D619-7707-44DD-94BB-6FE564B12356}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C476D619-7707-44DD-94BB-6FE564B12356}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D54F59F-6A25-4E0D-ADF2-F75276821549}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D54F59F-6A25-4E0D-ADF2-F75276821549}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D54F59F-6A25-4E0D-ADF2-F75276821549}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D54F59F-6A25-4E0D-ADF2-F75276821549}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C0F44141-2A1B-4A6C-8CA8-E9AA4F6F64BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0F44141-2A1B-4A6C-8CA8-E9AA4F6F64BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0F44141-2A1B-4A6C-8CA8-E9AA4F6F64BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0F44141-2A1B-4A6C-8CA8-E9AA4F6F64BE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3F4036E4-922F-4F6D-AA32-F322C81857D7}
+	EndGlobalSection
+EndGlobal
